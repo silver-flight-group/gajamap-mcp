@@ -6,7 +6,7 @@ Built only from open public data whose licenses allow commercial and AI use, wit
 - MCP endpoint: `https://api.gajamap.com/mcp` (Streamable HTTP, stateless; protocol 2026-07-28, 2025-11-25,
   2025-06-18, and 2025-03-26)
 - Docs: [api.gajamap.com/llms.txt](https://api.gajamap.com/llms.txt), [OpenAPI 3.1](https://api.gajamap.com/openapi.json)
-- Keys, pricing, and coverage: **[gajamap.com/developers](https://gajamap.com/developers/)** (free tier: 300 calls a day)
+- Works without a key (100 calls a day per IP). A free key raises that to 300 a day; keys, pricing, and coverage: **[gajamap.com/developers](https://gajamap.com/developers/)**
 - Official MCP Registry: `com.gajamap/korea`
 
 This repository holds only the listing files (this README and `server.json`). The server is hosted; there is no code

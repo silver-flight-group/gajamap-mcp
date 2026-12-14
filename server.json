@@ -3,7 +3,7 @@
   "name": "com.gajamap/korea",
   "title": "Gaja Map (가자맵): Korea places and transit",
   "description": "Korean places, addresses, and transit directions from open data licensed for AI use.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://gajamap.com/developers/",
   "remotes": [
     {
@@ -12,8 +12,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your Gaja Map API key>; free keys at https://gajamap.com/developers/",
-          "isRequired": true,
+          "description": "Optional. Works without a key, with a daily limit; for more, Bearer <your Gaja Map API key> (free keys at https://gajamap.com/developers/)",
+          "isRequired": false,
           "isSecret": true
         }
       ]
