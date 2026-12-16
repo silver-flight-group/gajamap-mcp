@@ -1,5 +1,7 @@
 # Gaja Map (가자맵) MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-silver-flight-group-gajamap-mcp-60cf9abd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-silver-flight-group-gajamap-mcp-60cf9abd)
+
 Korean places, addresses, and transit directions for AI assistants, as a hosted MCP server and plain HTTP API.
 Built only from open public data whose licenses allow commercial and AI use, with the source and date on every answer.
 
