@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.gajamap/korea",
   "title": "Gaja Map (가자맵): Korea places and transit",
-  "description": "Korean places, addresses, and transit directions from open data licensed for AI use.",
-  "version": "1.0.1",
+  "description": "Korean places, addresses, transit directions, live bus and subway arrivals, and step-free routes from open data licensed for AI use.",
+  "version": "1.1.0",
   "websiteUrl": "https://gajamap.com/developers/",
   "remotes": [
     {
